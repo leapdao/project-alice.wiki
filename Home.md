@@ -54,7 +54,7 @@ When user tries to withdraw PSC from Parsec chain to Ethereum network. An exit i
 States: pending A (Ethereum ~30 sec), in queue (7 days), challenged/pending B (Ethereum ~30 sec), complete
 ```
 
-### Computation Transaction:
+### Computation:
 
 This is a transaction that calls a smart contract with some data.
 
