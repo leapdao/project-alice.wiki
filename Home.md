@@ -1,4 +1,6 @@
 
+![draft](img/draft.png)
+
 ## Transaction Types:
 
 ### Deposit:
@@ -68,3 +70,5 @@ Fee: calculated from gas * gasPrice
 Time: can be deducted from header of block where tx included  
 States: pending (1-5 sec), complete (computation can be success or failed)  
 ```
+
+![mock](img/mock.png)
